@@ -1,0 +1,241 @@
+{
+  "per_seed": [
+    {
+      "Static rules": {
+        "accuracy": 0.500625,
+        "precision": 0.5116279069767442,
+        "recall": 0.0275,
+        "f1": 0.05219454329774614,
+        "tp": 22,
+        "fp": 21,
+        "fn": 778,
+        "tn": 779
+      },
+      "Heuristic agents": {
+        "accuracy": 0.493125,
+        "precision": 0.4,
+        "recall": 0.0275,
+        "f1": 0.05146198830409357,
+        "tp": 22,
+        "fp": 33,
+        "fn": 778,
+        "tn": 767
+      },
+      "Rules (static+agents)": {
+        "accuracy": 0.49375,
+        "precision": 0.4305555555555556,
+        "recall": 0.03875,
+        "f1": 0.07110091743119266,
+        "tp": 31,
+        "fp": 41,
+        "fn": 769,
+        "tn": 759
+      },
+      "ML only": {
+        "accuracy": 0.564375,
+        "precision": 0.6152125279642058,
+        "recall": 0.34375,
+        "f1": 0.4410585404971933,
+        "tp": 275,
+        "fp": 172,
+        "fn": 525,
+        "tn": 628
+      },
+      "Hybrid (all fused)": {
+        "accuracy": 0.559375,
+        "precision": 0.5963488843813387,
+        "recall": 0.3675,
+        "f1": 0.4547563805104408,
+        "tp": 294,
+        "fp": 199,
+        "fn": 506,
+        "tn": 601
+      },
+      "_auc": 0.58733203125,
+      "_pair_acc": 0.64125
+    },
+    {
+      "Static rules": {
+        "accuracy": 0.500625,
+        "precision": 0.5116279069767442,
+        "recall": 0.0275,
+        "f1": 0.05219454329774614,
+        "tp": 22,
+        "fp": 21,
+        "fn": 778,
+        "tn": 779
+      },
+      "Heuristic agents": {
+        "accuracy": 0.493125,
+        "precision": 0.4,
+        "recall": 0.0275,
+        "f1": 0.05146198830409357,
+        "tp": 22,
+        "fp": 33,
+        "fn": 778,
+        "tn": 767
+      },
+      "Rules (static+agents)": {
+        "accuracy": 0.49375,
+        "precision": 0.4305555555555556,
+        "recall": 0.03875,
+        "f1": 0.07110091743119266,
+        "tp": 31,
+        "fp": 41,
+        "fn": 769,
+        "tn": 759
+      },
+      "ML only": {
+        "accuracy": 0.554375,
+        "precision": 0.6135770234986945,
+        "recall": 0.29375,
+        "f1": 0.3972950126796281,
+        "tp": 235,
+        "fp": 148,
+        "fn": 565,
+        "tn": 652
+      },
+      "Hybrid (all fused)": {
+        "accuracy": 0.55375,
+        "precision": 0.6018957345971564,
+        "recall": 0.3175,
+        "f1": 0.4157119476268412,
+        "tp": 254,
+        "fp": 168,
+        "fn": 546,
+        "tn": 632
+      },
+      "_auc": 0.58791953125,
+      "_pair_acc": 0.6725
+    },
+    {
+      "Static rules": {
+        "accuracy": 0.500625,
+        "precision": 0.5116279069767442,
+        "recall": 0.0275,
+        "f1": 0.05219454329774614,
+        "tp": 22,
+        "fp": 21,
+        "fn": 778,
+        "tn": 779
+      },
+      "Heuristic agents": {
+        "accuracy": 0.493125,
+        "precision": 0.4,
+        "recall": 0.0275,
+        "f1": 0.05146198830409357,
+        "tp": 22,
+        "fp": 33,
+        "fn": 778,
+        "tn": 767
+      },
+      "Rules (static+agents)": {
+        "accuracy": 0.49375,
+        "precision": 0.4305555555555556,
+        "recall": 0.03875,
+        "f1": 0.07110091743119266,
+        "tp": 31,
+        "fp": 41,
+        "fn": 769,
+        "tn": 759
+      },
+      "ML only": {
+        "accuracy": 0.559375,
+        "precision": 0.6287262872628726,
+        "recall": 0.29,
+        "f1": 0.39692044482463645,
+        "tp": 232,
+        "fp": 137,
+        "fn": 568,
+        "tn": 663
+      },
+      "Hybrid (all fused)": {
+        "accuracy": 0.5525,
+        "precision": 0.6,
+        "recall": 0.315,
+        "f1": 0.4131147540983606,
+        "tp": 252,
+        "fp": 168,
+        "fn": 548,
+        "tn": 632
+      },
+      "_auc": 0.5956625,
+      "_pair_acc": 0.64125
+    }
+  ],
+  "bootstrap": {
+    "Static rules": [
+      0.4986684420772304,
+      0.5027105824336932
+    ],
+    "Heuristic agents": [
+      0.488329178577233,
+      0.4974193548387097
+    ],
+    "Rules (static+agents)": [
+      0.4887356916636512,
+      0.49815276616436116
+    ],
+    "ML only": [
+      0.5469665374847698,
+      0.5824132085923837
+    ],
+    "Hybrid (all fused)": [
+      0.5415150533295837,
+      0.5780655477522517
+    ]
+  },
+  "calibration": {
+    "ml": {
+      "LIKELY_DEFECT": 0.615
+    },
+    "_threshold": 0.6,
+    "_note": "ML precision and threshold learned from out-of-fold BugsInPy predictions; rule sources keep prior precision"
+  },
+  "securityeval": {
+    "stats": {
+      "COMMAND_INJECTION": {
+        "n": 2,
+        "static": 0,
+        "agents": 1,
+        "hybrid": 1
+      },
+      "SQL_INJECTION": {
+        "n": 2,
+        "static": 2,
+        "agents": 2,
+        "hybrid": 2
+      },
+      "UNSAFE_EVAL": {
+        "n": 4,
+        "static": 3,
+        "agents": 3,
+        "hybrid": 3
+      },
+      "HARDCODED_SECRET": {
+        "n": 6,
+        "static": 0,
+        "agents": 3,
+        "hybrid": 3
+      },
+      "WEAK_HASH": {
+        "n": 4,
+        "static": 1,
+        "agents": 1,
+        "hybrid": 1
+      },
+      "INSECURE_DESERIALIZATION": {
+        "n": 4,
+        "static": 3,
+        "agents": 3,
+        "hybrid": 3
+      }
+    },
+    "total": {
+      "n": 22,
+      "static": 9,
+      "agents": 13,
+      "hybrid": 13
+    }
+  }
+}

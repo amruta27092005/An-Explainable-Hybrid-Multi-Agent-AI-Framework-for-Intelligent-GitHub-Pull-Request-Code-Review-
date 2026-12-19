@@ -1,0 +1,7 @@
+{
+  "ml": {
+    "LIKELY_DEFECT": 0.615
+  },
+  "_threshold": 0.6,
+  "_note": "ML precision and threshold learned from out-of-fold BugsInPy predictions; rule sources keep prior precision"
+}

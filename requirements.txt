@@ -1,0 +1,7 @@
+# Rule layer, agents, coordinator, explainer, GitHub integration: Python standard library only.
+# The ML agent and the training/evaluation need:
+scikit-learn==1.10.0
+joblib>=1.3
+numpy>=1.24
+matplotlib>=3.7      # only for results/real_data_comparison.png
+# optional: bandit>=1.7   (--use-bandit)
